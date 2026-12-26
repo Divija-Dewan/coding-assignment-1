@@ -1,5 +1,5 @@
 # coding-assignment-1
 
-the oops assignment and files are in the Oops folder. 
-All exercises of DeepML are in the DeepML.py file 
-Section 4 is solved in transformer LM. 
+1. The oops assignment and files are in the Oops folder. 
+2. All exercises of DeepML are in the DeepML folder
+3. The colab notebook for section 4 is labelled CS336_Assignment1
